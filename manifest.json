@@ -1,0 +1,127 @@
+[
+  {
+    "file": "fabric_dataset.zip.part001",
+    "bytes": 41943040,
+    "sha256": "e4014b136b911b759978cd1e9e668ad0d48222e869a1b0faf7f18af92ff5e1e5"
+  },
+  {
+    "file": "fabric_dataset.zip.part002",
+    "bytes": 41943040,
+    "sha256": "ca65e864f1d9f835e22025dfab91f28b3e9c211dbcb994995842b048de0f51ab"
+  },
+  {
+    "file": "fabric_dataset.zip.part003",
+    "bytes": 41943040,
+    "sha256": "233a80aa558670866ed82b38faf2d2ae2441da4bb99b18ef798505ff4898ff0f"
+  },
+  {
+    "file": "fabric_dataset.zip.part004",
+    "bytes": 41943040,
+    "sha256": "3ba87d71399cc041fb0b681342d0e53cc3c45637a24c394b4eb2422065fe04ef"
+  },
+  {
+    "file": "fabric_dataset.zip.part005",
+    "bytes": 41943040,
+    "sha256": "466df94dc314b49da3a8ee9fc546f295690b4e008d515203517b20e7b632f4bf"
+  },
+  {
+    "file": "fabric_dataset.zip.part006",
+    "bytes": 41943040,
+    "sha256": "57285dd1b4c7ec5caa868e346908597bf30fd0d59016c218dc54c3310f776671"
+  },
+  {
+    "file": "fabric_dataset.zip.part007",
+    "bytes": 41943040,
+    "sha256": "64d333ae8c7800e01eb91201a5424f8aeecaba4b1d3ace5e9555d36221c6bc4e"
+  },
+  {
+    "file": "fabric_dataset.zip.part008",
+    "bytes": 41943040,
+    "sha256": "8eb2b93c07ad0354fc9d9b4f9871ef49bcb8c7a27024e04a286f9b4b957b612d"
+  },
+  {
+    "file": "fabric_dataset.zip.part009",
+    "bytes": 41943040,
+    "sha256": "f5599235ca2aace20096313cb2157fd3289f1656ec9260a6730272f963e4b104"
+  },
+  {
+    "file": "fabric_dataset.zip.part010",
+    "bytes": 41943040,
+    "sha256": "fc641e3cb3a241124130cc56119361f1ccb1318b771c4c71f53256323096388e"
+  },
+  {
+    "file": "fabric_dataset.zip.part011",
+    "bytes": 41943040,
+    "sha256": "d63835cc27e9966c07bcab4e3383d6943fc2a7ef3ff30fca6bb37c2a13ac2fa1"
+  },
+  {
+    "file": "fabric_dataset.zip.part012",
+    "bytes": 31172712,
+    "sha256": "6fdd01af6bfc7f2ec693cfc1fd1506988a65278d04ca410cd3411ac29c4e96f5"
+  },
+  {
+    "file": "teeth_dataset.zip.part001",
+    "bytes": 41943040,
+    "sha256": "cd2ff0d8193ade1d3ffc96b85dd305f9607e9a40be540deca18e03a617284bfe"
+  },
+  {
+    "file": "teeth_dataset.zip.part002",
+    "bytes": 41943040,
+    "sha256": "2ccc79b935a67c3a824d48e44902aa26c2228fd705b0f309b7e26b4aaea08391"
+  },
+  {
+    "file": "teeth_dataset.zip.part003",
+    "bytes": 41943040,
+    "sha256": "fc6ea020d671487dc2da8aabbc09b994b42dca39fd8a90e96c017db2dc1f78b5"
+  },
+  {
+    "file": "teeth_dataset.zip.part004",
+    "bytes": 41943040,
+    "sha256": "9600f611cc21cc0a950d9bfa42b72239069d70b536fa1ac9381309a6b48f7531"
+  },
+  {
+    "file": "teeth_dataset.zip.part005",
+    "bytes": 41943040,
+    "sha256": "03eafeaccee13427e1b19f5e278613d9bc0462a8f356ace0a24f3fcb72e90501"
+  },
+  {
+    "file": "teeth_dataset.zip.part006",
+    "bytes": 41943040,
+    "sha256": "0c566898b55533d81f7072dda0442f1d42f0dbe657dd74e596e40b8f925cf5a7"
+  },
+  {
+    "file": "teeth_dataset.zip.part007",
+    "bytes": 41943040,
+    "sha256": "a4f5c034aeee70d41976812909caf246f6595c135854fd613ddb39aa5b99152c"
+  },
+  {
+    "file": "teeth_dataset.zip.part008",
+    "bytes": 41943040,
+    "sha256": "b6a9aaf43006486ad4350df07227180ce5b7d8cb3dc99fd1a822a843373eb730"
+  },
+  {
+    "file": "teeth_dataset.zip.part009",
+    "bytes": 41943040,
+    "sha256": "b111de3473de17ccbd661df7863430823ee9c235a216e4e710e87c2a57fade52"
+  },
+  {
+    "file": "teeth_dataset.zip.part010",
+    "bytes": 41943040,
+    "sha256": "5f6c1d4104cc609582b2e3510fc02cd7982e86801ea99b5e1f6a9c2987d977e8"
+  },
+  {
+    "file": "teeth_dataset.zip.part011",
+    "bytes": 19080422,
+    "sha256": "4a4ffe9e04abfc308b2db5bfd904f9b51121a3165471d656be7e27a322886358"
+  },
+  {
+    "file": "5号树脂深色子弹头_布带_YOLO26n_best.pt",
+    "bytes": 5485743,
+    "sha256": "20c5dac5f3900945bdf3c18986f4fb4d5e07146d37f0e7e5a97ee9eccc9a09d5"
+  },
+  {
+    "file": "5号树脂深色子弹头_拉齿_YOLO11n_best.pt",
+    "bytes": 5481553,
+    "sha256": "001c01b2454e42d90b5e68887c55c88d169140c6fccbaf83f3cdf6a90c16889c"
+  }
+]
